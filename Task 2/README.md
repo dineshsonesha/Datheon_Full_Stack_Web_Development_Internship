@@ -1,16 +1,29 @@
-# React + Vite
+# Task 2 — Daymark task manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Daymark is a responsive React task manager. Create, edit, complete, delete, categorize, search, and filter tasks. Task data is saved in browser `localStorage` under the `daymark.tasks` key, so it remains available after a reload in the same browser.
 
-Currently, two official plugins are available:
+## Run locally
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```bash
+cd "Task 2"
+npm install
+npm run dev
+```
 
-## React Compiler
+Open the Vite URL shown in the terminal. No API server or database is required.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+- Work, Personal, and Study categories
+- Optional due dates and overdue indicators
+- All, Active, and Completed status filters
+- Category filter and quick title search
+- Edit, completion toggle, delete, and clear completed actions
+- Responsive layout, dark theme, and reduced-motion support
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Checks
+
+```bash
+npm run build
+npm run lint
+```
